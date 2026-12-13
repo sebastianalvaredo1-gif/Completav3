@@ -99,13 +99,13 @@ class _HomePageState extends State<HomePage>
             ),
             titleSpacing: 0,
             title: Text(
-              kFixedTitle,
+              kTitleDni,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                fontSize: 20,
+                fontSize: 18,
                 fontWeight: FontWeight.w700,
-                letterSpacing: 1,
+                letterSpacing: 0.5,
               ),
             ),
             actions: [
