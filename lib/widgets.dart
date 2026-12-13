@@ -409,8 +409,13 @@ class _MaquetaBottomBarState extends State<MaquetaBottomBar> {
   }
 
   void _go(int tab) {
-    if (tab == widget.current) return;
     final nav = Navigator.of(context);
+    if (tab == 0) {
+      // "Inicio": vuelve siempre a la pantalla de inicio, desde cualquier pantalla.
+      nav.popUntil((r) => r.isFirst);
+      return;
+    }
+    if (tab == widget.current) return;
     nav.popUntil((r) => r.isFirst);
     if (tab == 1) nav.push(instantRoute((_) => NewsPage(store: widget.store)));
     if (tab == 2) nav.push(instantRoute((_) => PhonesPage(store: widget.store)));
