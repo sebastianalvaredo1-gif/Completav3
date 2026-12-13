@@ -63,7 +63,7 @@ class _DriverLicensePageState extends State<DriverLicensePage> {
         ),
         titleSpacing: 0,
         title: Text(
-          '$kFixedTitle - ${front ? 'Frente' : 'Dorso'}',
+          '$kTitleLicense - ${front ? 'Frente' : 'Dorso'}',
           style: const TextStyle(
             fontSize: 19,
             fontWeight: FontWeight.w700,
