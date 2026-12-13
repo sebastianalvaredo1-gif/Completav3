@@ -6,7 +6,7 @@ const kFont = 'Roboto';
 
 /// Tipografía del logo "miMaqueta" (se descarga en la compilación; si no está, usa Roboto).
 const kLogoFont = 'EncodeSans';
-const kFixedTitle = 'SIN VALIDEZ LEGAL';
+const kFixedTitle = 'miArgentina;
 const kDefaultName = 'Ejemplo maqueta';
 const kDefaultValue = 'Ejemplo';
 const kDefaultDocLabel = 'Maqueta';
