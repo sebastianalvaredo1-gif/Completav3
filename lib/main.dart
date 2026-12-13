@@ -53,6 +53,12 @@ class MaquetaApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: kPrimary),
         scaffoldBackgroundColor: Colors.white,
       ),
+      // Los tamaños de letra de la maqueta están medidos con la letra del
+      // sistema en 100 %: así se ve igual en cualquier celular.
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(textScaler: TextScaler.noScaling),
+        child: child!,
+      ),
       home: StartPage(store: store),
     );
   }
