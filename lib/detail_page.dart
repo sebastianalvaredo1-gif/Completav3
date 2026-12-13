@@ -46,11 +46,13 @@ class DetailPage extends StatelessWidget {
         foregroundColor: Colors.white,
         titleSpacing: 0,
         title: const Text(
-          kFixedTitle,
+          kTitleDetail,
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
           style: TextStyle(
-            fontSize: 20,
+            fontSize: 18,
             fontWeight: FontWeight.w700,
-            letterSpacing: 1,
+            letterSpacing: 0.5,
           ),
         ),
       ),
